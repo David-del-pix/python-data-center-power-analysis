@@ -60,7 +60,7 @@ No external libraries are required.
 
 1. Clone this repository:
 
-   git clone https://github.com/YOUR-USERNAME/python-data-center-power-analysis.git
+   git clone https://github.com/David-del-pix/python-data-center-power-analysis.git
 
 2. Open the project folder.
 
